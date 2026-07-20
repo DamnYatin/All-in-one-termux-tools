@@ -26,6 +26,7 @@
 
 ## 🔍 Information Gathering & OSINT
 
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, orchestrating 80+ offensive tools as an MCP host with proof of exploitation and a local privacy gateway (the LLM never sees real IPs or credentials).
 - [amass](https://github.com/owasp-amass/amass) - In-depth attack surface mapping and asset discovery tool by OWASP. [![->](https://img.shields.io/github/stars/owasp-amass/amass.svg?style=social&label=Star&maxAge=2592000)](https://github.com/owasp-amass/amass/stargazers/)
 - [ATSCAN](https://github.com/AlisamTechnology/ATSCAN) - Advanced dork search & mass exploit scanner. [![->](https://img.shields.io/github/stars/AlisamTechnology/ATSCAN.svg?style=social&label=Star&maxAge=2592000)](https://github.com/AlisamTechnology/ATSCAN/stargazers/)
 - [bbot](https://github.com/blacklanternsecurity/bbot) - Recursive internet scanner for hackers, inspired by Spiderfoot but designed to be faster and more reliable. Actively maintained 2025. [![->](https://img.shields.io/github/stars/blacklanternsecurity/bbot.svg?style=social&label=Star&maxAge=2592000)](https://github.com/blacklanternsecurity/bbot/stargazers/)
