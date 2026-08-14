@@ -84,6 +84,7 @@
 - [trape](https://github.com/jofpin/trape) - People tracker on the Internet: OSINT analysis and research tool. [![->](https://img.shields.io/github/stars/jofpin/trape.svg?style=social&label=Star&maxAge=2592000)](https://github.com/jofpin/trape/stargazers/)
 - [trufflehog](https://github.com/trufflesecurity/trufflehog) - Find and verify leaked credentials in git history, S3, filesystem, and more. Actively maintained 2025. [![->](https://img.shields.io/github/stars/trufflesecurity/trufflehog.svg?style=social&label=Star&maxAge=2592000)](https://github.com/trufflesecurity/trufflehog/stargazers/)
 - [WhatWeb](https://github.com/urbanadventurer/WhatWeb) - Next generation web scanner — identifies technologies used by websites. [![->](https://img.shields.io/github/stars/urbanadventurer/WhatWeb.svg?style=social&label=Star&maxAge=2592000)](https://github.com/urbanadventurer/WhatWeb/stargazers/)
+- [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) — Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 
 ---
 
@@ -108,7 +109,6 @@
 - [faraday](https://github.com/infobyte/faraday) - Collaborative penetration test and vulnerability management platform. [![->](https://img.shields.io/github/stars/infobyte/faraday.svg?style=social&label=Star&maxAge=2592000)](https://github.com/infobyte/faraday/stargazers/)
 - [feroxbuster](https://github.com/epi052/feroxbuster) - Fast, simple, recursive content discovery tool written in Rust. Actively maintained 2025. [![->](https://img.shields.io/github/stars/epi052/feroxbuster.svg?style=social&label=Star&maxAge=2592000)](https://github.com/epi052/feroxbuster/stargazers/)
 - [ffuf](https://github.com/ffuf/ffuf) - Fast web fuzzer written in Go for discovering hidden web content. Actively maintained 2025. [![->](https://img.shields.io/github/stars/ffuf/ffuf.svg?style=social&label=Star&maxAge=2592000)](https://github.com/ffuf/ffuf/stargazers/)
-- [findomain](https://github.com/Edu4rdSHL/findomain) - Fastest cross-platform subdomain enumerator. [![->](https://img.shields.io/github/stars/Edu4rdSHL/findomain.svg?style=social&label=Star&maxAge=2592000)](https://github.com/Edu4rdSHL/findomain/stargazers/)
 - [fuckshitup](https://github.com/Smaash/fuckshitup) - PHP-CLI vulnerability scanner. [![->](https://img.shields.io/github/stars/Smaash/fuckshitup.svg?style=social&label=Star&maxAge=2592000)](https://github.com/Smaash/fuckshitup/stargazers/)
 - [fuxploider](https://github.com/almandin/fuxploider) - File upload vulnerability scanner and exploitation tool. [![->](https://img.shields.io/github/stars/almandin/fuxploider.svg?style=social&label=Star&maxAge=2592000)](https://github.com/almandin/fuxploider/stargazers/)
 - [gobuster](https://github.com/OJ/gobuster) - Directory/file, DNS, and VHost busting tool written in Go. [![->](https://img.shields.io/github/stars/OJ/gobuster.svg?style=social&label=Star&maxAge=2592000)](https://github.com/OJ/gobuster/stargazers/)
